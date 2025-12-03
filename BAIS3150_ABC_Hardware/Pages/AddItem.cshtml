@@ -1,0 +1,78 @@
+﻿@page
+@model BAIS3150_ABC_Hardware.Pages.AddItemModel
+@{
+    Layout = "_Layout";
+    ViewData["Title"] = "Add Item";
+}
+
+@section scriptContent
+{
+    <script src="~/libraries/jquery/jquery.js"></script>
+    <script src="~/libraries/jquery-validate/jquery.validate.js"></script>
+    <script src="~/libraries/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js"></script>
+    <script>
+        function resetForm() {
+            document.querySelector("input[name='ItemCode']").value = '';
+            document.querySelector("input[name='Description']").value = '';
+            document.querySelector("input[name='UnitPrice']").value = '0';
+            document.querySelector("input[name='QuantityOnHand']").value = '0';
+
+            const confirmationMessageElem = document.querySelector('.confirmation-message');
+            if (confirmationMessageElem) {
+                confirmationMessageElem.textContent = '';
+            }
+        }
+    </script>
+}
+
+<form method="post">
+    <table>
+        <tr>
+            <td><h1>Add a new item:</h1></td>
+        </tr>
+        <tr>
+            <td>Item Code:</td>
+            <td>
+                <input type="text" name="ItemCode" asp-for="ItemCode" />
+                <span asp-validation-for="ItemCode"></span>
+            </td>
+        </tr>
+        <tr>
+            <td>Description:</td>
+            <td>
+                <input type="text" name="Description" asp-for="Description" />
+                <span asp-validation-for="Description"></span>
+            </td>
+        </tr>
+        <tr>
+            <td>Unit Price:</td>
+            <td>
+                <input type="number" step="0.01" name="UnitPrice" asp-for="UnitPrice" min="0" />
+                <span asp-validation-for="UnitPrice"></span>
+            </td>
+        </tr>
+        <tr>
+            <td>Quantity on Hand:</td>
+            <td>
+                <input type="number" name="QuantityOnHand" asp-for="QuantityOnHand" min="0" />
+                <span asp-validation-for="QuantityOnHand"></span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <br />
+                <input type="submit" name="Submit" value="Submit" />
+                <input type="button" name="Submit" value="Reset" onclick="resetForm()" />
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <br />
+                @if (Model.ConfirmationMessage != null)
+                {
+                    <p class="confirmation-message">@Model.ConfirmationMessage</p>
+                }
+            </td>
+        </tr>
+    </table>
+</form>

@@ -1,0 +1,99 @@
+﻿@page
+@model BAIS3150_ABC_Hardware.Pages.DeleteCustomerModel
+@{
+    Layout = "_Layout";
+    ViewData["Title"] = "DeleteCustomer";
+}
+
+@section scriptContent
+{
+    <script src="~/libraries/jquery/jquery.js"></script>
+    <script src="~/libraries/jquery-validate/jquery.validate.js"></script>
+    <script src="~/libraries/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js"></script>
+    <script>
+        function resetForm() {
+            document.querySelector("input[name='CustomerID']").value = '';
+            document.querySelector("input[name='CustomerName']").value = '';
+            document.querySelector("input[name='Address']").value = '';
+            document.querySelector("input[name='City']").value = '';
+            document.querySelector("input[name='Province']").value = '';
+            document.querySelector("input[name='PostalCode']").value = '';
+            document.querySelector("input[name='CustomerIDDisplay']").value = '';
+
+            const confirmationMessageElem = document.querySelector('.confirmation-message');
+            if (confirmationMessageElem) {
+                confirmationMessageElem.textContent = '';
+            }
+        }
+    </script>
+}
+
+<form method="post">
+    <table>
+        <tr>
+            <td><h1>Delete Customer:</h1></td>
+        </tr>
+        <tr>
+            <td>Enter Customer ID:</td>
+            <td>
+                <input type="text" name="CustomerID" asp-for="CustomerID" />
+                <span asp-validation-for="CustomerID"></span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <input type="submit" name="Submit" value="Find" />
+            </td>
+            <td>
+                @if (Model.ConfirmationMessage != null)
+                {
+                    <p class="confirmation-message">@Model.ConfirmationMessage</p>
+                }
+            </td>
+        </tr>
+        <tr>
+            <td>Customer ID:</td>
+            <td>
+                <input type="text" name="CustomerIDDisplay" value="@Model.CustomerIDDisplay" readonly />
+            </td>
+        </tr>
+        <tr>
+            <td>Customer Name:</td>
+            <td>
+                <input type="text" name="CustomerName" value="@Model.CustomerName" disabled="disabled" />
+            </td>
+        </tr>
+        <tr>
+            <td>Address:</td>
+            <td>
+                <input type="text" name="Address" value="@Model.Address" disabled="disabled" />
+            </td>
+        </tr>
+        <tr>
+            <td>City:</td>
+            <td>
+                <input type="text" name="City" value="@Model.City" disabled="disabled" />
+            </td>
+        </tr>
+        <tr>
+            <td>Province:</td>
+            <td>
+                <input type="text" name="Province" value="@Model.Province" disabled="disabled" />
+            </td>
+        </tr>
+        <tr>
+            <td>Postal Code:</td>
+            <td>
+                <input type="text" name="PostalCode" value="@Model.PostalCode" disabled="disabled" />
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <input type="submit" name="Submit" value="Remove" />
+            </td>
+            <td>
+                <input type="button" name="Submit" value="Reset" onclick="resetForm()" />
+            </td>
+        </tr>
+    </table>
+</form>

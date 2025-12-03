@@ -1,0 +1,96 @@
+﻿@page
+@model BAIS3150_ABC_Hardware.Pages.AddCustomerModel
+@{
+    Layout = "_Layout";
+    ViewData["Title"] = "AddCustomer";
+}
+
+@section scriptContent
+{
+    <script src="~/libraries/jquery/jquery.js"></script>
+    <script src="~/libraries/jquery-validate/jquery.validate.js"></script>
+    <script src="~/libraries/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js"></script>
+    <script>
+        function resetForm() {
+            document.querySelector("input[name='CustomerID']").value = '';
+            document.querySelector("input[name='CustomerName']").value = '';
+            document.querySelector("input[name='Address']").value = '';
+            document.querySelector("input[name='City']").value = '';
+            document.querySelector("input[name='Province']").value = '';
+            document.querySelector("input[name='PostalCode']").value = '';
+
+            const confirmationMessageElem = document.querySelector('.confirmation-message');
+            if (confirmationMessageElem) {
+                confirmationMessageElem.textContent = '';
+            }
+        }
+    </script>
+}
+
+<form method="post">
+    <table>
+        <tr>
+            <td><h1>Add a new customer:</h1></td>
+        </tr>
+        <tr>
+            <td>Customer ID:</td>
+            <td>
+                <input type="text" name="CustomerID" asp-for="CustomerID" />
+                <span asp-validation-for="CustomerID"></span>
+            </td>
+        </tr>
+        <tr>
+            <td>Customer Name:</td>
+            <td>
+                <input type="text" name="CustomerName" asp-for="CustomerName" />
+                <span asp-validation-for="CustomerName"></span>
+            </td>
+        </tr>
+        <tr>
+            <td>Address:</td>
+            <td>
+                <input type="text" name="Address" asp-for="Address" />
+                <span asp-validation-for="Address"></span>
+            </td>
+        </tr>
+        <tr>
+            <td>City:</td>
+            <td>
+                <input type="text" name="City" asp-for="City" />
+                <span asp-validation-for="City"></span>
+            </td>
+        </tr>
+        <tr>
+            <td>Province:</td>
+            <td>
+                <input type="text" name="Province" asp-for="Province" />
+                <span asp-validation-for="Province"></span>
+            </td>
+        </tr>
+        <tr>
+            <td>Postal Code:</td>
+            <td>
+                <input type="text" name="PostalCode" asp-for="PostalCode" />
+                <span asp-validation-for="PostalCode"></span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <br />
+                <input type="submit" name="Submit" value="Submit" />
+            </td>
+            <td>
+                <input type="button" name="Reset" value="Reset" onclick="resetForm()" />
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <br />
+                @if (Model.ConfirmationMessage != null)
+                {
+                    <p class="confirmation-message">@Model.ConfirmationMessage</p>
+                }
+            </td>
+        </tr>
+    </table>
+</form>

@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\BAIS3150_ABC_Hardware.props" />
+</Project>

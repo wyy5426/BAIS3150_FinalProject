@@ -1,0 +1,42 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" charset="utf-8" />
+    <title>@ViewData["Title"]</title>
+    <link rel="stylesheet" type="text/css" href="~/css/Style.css" />
+    @RenderSection("scriptContent", required: false)
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <img src="~/images/logo.png" alt="Logo" class="logo" />
+            <h1>ABC Hardware</h1>
+        </div>
+    </header>
+    <nav class="navbar">
+        <ul>
+            <li><a href="~/Index">Home</a></li>
+            <li><a href="~/AddItem">Add Item</a></li>
+            <li><a href="~/UpdateItem">Update Item</a></li>
+            <li><a href="~/DeleteItem">Delete Item</a></li>
+            <li><a href="~/AddCustomer">Add Customer</a></li>
+            <li><a href="~/UpdateCustomer">Update Customer</a></li>
+            <li><a href="~/DeleteCustomer">Delete Customer</a></li>
+            <li><a href="~/ProcessSale">Process a Sale</a></li>
+        </ul>
+    </nav>
+    <main class="main">
+        @RenderBody()
+    </main>
+    <footer>
+        <div class="footer-content">
+            <p>&copy; @DateTime.Now.Year ABC Hardware All rights reserved.</p>
+            <p>
+                <a href="#">Contact Us</a> |
+                <a href="#">Privacy Policy</a> |
+                <a href="#">Terms of Service</a>
+            </p>
+        </div>
+    </footer>
+</body>
+</html>

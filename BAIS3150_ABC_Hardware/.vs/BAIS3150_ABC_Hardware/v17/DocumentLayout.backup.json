@@ -1,0 +1,515 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|e:\\baist\\fall 2024\\bais3150  softwawre development tools\\week 15 final project\\bais3150_abc_hardware\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|e:\\baist\\fall 2024\\bais3150  softwawre development tools\\week 15 final project\\bais3150_abc_hardware\\pages\\updateitem.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|solutionrelative:pages\\updateitem.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|e:\\baist\\fall 2024\\bais3150  softwawre development tools\\week 15 final project\\bais3150_abc_hardware\\domain\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|solutionrelative:domain\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|e:\\baist\\fall 2024\\bais3150  softwawre development tools\\week 15 final project\\bais3150_abc_hardware\\domain\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|solutionrelative:domain\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|e:\\baist\\fall 2024\\bais3150  softwawre development tools\\week 15 final project\\bais3150_abc_hardware\\domain\\saleitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|solutionrelative:domain\\saleitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|e:\\baist\\fall 2024\\bais3150  softwawre development tools\\week 15 final project\\bais3150_abc_hardware\\pages\\updatecustomer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|solutionrelative:pages\\updatecustomer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|e:\\baist\\fall 2024\\bais3150  softwawre development tools\\week 15 final project\\bais3150_abc_hardware\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|solutionrelative:pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|e:\\baist\\fall 2024\\bais3150  softwawre development tools\\week 15 final project\\bais3150_abc_hardware\\pages\\addcustomer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|solutionrelative:pages\\addcustomer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|e:\\baist\\fall 2024\\bais3150  softwawre development tools\\week 15 final project\\bais3150_abc_hardware\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|solutionrelative:pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|e:\\baist\\fall 2024\\bais3150  softwawre development tools\\week 15 final project\\bais3150_abc_hardware\\technicalservices\\sales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|solutionrelative:technicalservices\\sales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|e:\\baist\\fall 2024\\bais3150  softwawre development tools\\week 15 final project\\bais3150_abc_hardware\\technicalservices\\items.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|solutionrelative:technicalservices\\items.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|e:\\baist\\fall 2024\\bais3150  softwawre development tools\\week 15 final project\\bais3150_abc_hardware\\technicalservices\\customers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|solutionrelative:technicalservices\\customers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|e:\\baist\\fall 2024\\bais3150  softwawre development tools\\week 15 final project\\bais3150_abc_hardware\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|e:\\baist\\fall 2024\\bais3150  softwawre development tools\\week 15 final project\\bais3150_abc_hardware\\domain\\abcpos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|solutionrelative:domain\\abcpos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|e:\\baist\\fall 2024\\bais3150  softwawre development tools\\week 15 final project\\bais3150_abc_hardware\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|solutionrelative:wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|e:\\baist\\fall 2024\\bais3150  softwawre development tools\\week 15 final project\\bais3150_abc_hardware\\pages\\processsale.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|solutionrelative:pages\\processsale.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|e:\\baist\\fall 2024\\bais3150  softwawre development tools\\week 15 final project\\bais3150_abc_hardware\\pages\\deletecustomer.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|solutionrelative:pages\\deletecustomer.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|e:\\baist\\fall 2024\\bais3150  softwawre development tools\\week 15 final project\\bais3150_abc_hardware\\pages\\deletecustomer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|solutionrelative:pages\\deletecustomer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|e:\\baist\\fall 2024\\bais3150  softwawre development tools\\week 15 final project\\bais3150_abc_hardware\\pages\\processsale.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|solutionrelative:pages\\processsale.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|e:\\baist\\fall 2024\\bais3150  softwawre development tools\\week 15 final project\\bais3150_abc_hardware\\pages\\deleteitem.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|solutionrelative:pages\\deleteitem.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|e:\\baist\\fall 2024\\bais3150  softwawre development tools\\week 15 final project\\bais3150_abc_hardware\\pages\\deleteitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|solutionrelative:pages\\deleteitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|e:\\baist\\fall 2024\\bais3150  softwawre development tools\\week 15 final project\\bais3150_abc_hardware\\pages\\updateitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|solutionrelative:pages\\updateitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|e:\\baist\\fall 2024\\bais3150  softwawre development tools\\week 15 final project\\bais3150_abc_hardware\\pages\\updatecustomer.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|solutionrelative:pages\\updatecustomer.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|e:\\baist\\fall 2024\\bais3150  softwawre development tools\\week 15 final project\\bais3150_abc_hardware\\pages\\addcustomer.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|solutionrelative:pages\\addcustomer.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|e:\\baist\\fall 2024\\bais3150  softwawre development tools\\week 15 final project\\bais3150_abc_hardware\\pages\\additem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|solutionrelative:pages\\additem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|e:\\baist\\fall 2024\\bais3150  softwawre development tools\\week 15 final project\\bais3150_abc_hardware\\pages\\additem.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|solutionrelative:pages\\additem.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|e:\\baist\\fall 2024\\bais3150  softwawre development tools\\week 15 final project\\bais3150_abc_hardware\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|solutionrelative:pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|e:\\baist\\fall 2024\\bais3150  softwawre development tools\\week 15 final project\\bais3150_abc_hardware\\domain\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|solutionrelative:domain\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|e:\\baist\\fall 2024\\bais3150  softwawre development tools\\week 15 final project\\bais3150_abc_hardware\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|solutionrelative:pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|e:\\baist\\fall 2024\\bais3150  softwawre development tools\\week 15 final project\\bais3150_abc_hardware\\bais3150_abc_hardware.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{820FB3AB-8B24-4E49-8139-8FFD23A2A12A}|BAIS3150_ABC_Hardware.csproj|solutionrelative:bais3150_abc_hardware.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddCustomer.cshtml",
+              "DocumentMoniker": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\AddCustomer.cshtml",
+              "RelativeDocumentMoniker": "Pages\\AddCustomer.cshtml",
+              "ToolTip": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\AddCustomer.cshtml",
+              "RelativeToolTip": "Pages\\AddCustomer.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAFoAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-11T04:45:19.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml",
+              "ToolTip": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-11T04:44:43.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UpdateCustomer.cshtml",
+              "DocumentMoniker": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\UpdateCustomer.cshtml",
+              "RelativeDocumentMoniker": "Pages\\UpdateCustomer.cshtml",
+              "ToolTip": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\UpdateCustomer.cshtml",
+              "RelativeToolTip": "Pages\\UpdateCustomer.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-11T04:45:27.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SaleItem.cs",
+              "DocumentMoniker": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Domain\\SaleItem.cs",
+              "RelativeDocumentMoniker": "Domain\\SaleItem.cs",
+              "ToolTip": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Domain\\SaleItem.cs",
+              "RelativeToolTip": "Domain\\SaleItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T04:27:53.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Sale.cs",
+              "DocumentMoniker": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Domain\\Sale.cs",
+              "RelativeDocumentMoniker": "Domain\\Sale.cs",
+              "ToolTip": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Domain\\Sale.cs",
+              "RelativeToolTip": "Domain\\Sale.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T04:27:35.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Item.cs",
+              "DocumentMoniker": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Domain\\Item.cs",
+              "RelativeDocumentMoniker": "Domain\\Item.cs",
+              "ToolTip": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Domain\\Item.cs",
+              "RelativeToolTip": "Domain\\Item.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T04:28:07.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UpdateItem.cshtml.cs",
+              "DocumentMoniker": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\UpdateItem.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\UpdateItem.cshtml.cs",
+              "ToolTip": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\UpdateItem.cshtml.cs",
+              "RelativeToolTip": "Pages\\UpdateItem.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T05:36:00.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-12-11T04:50:04.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Pages\\_ViewImports.cshtml",
+              "ToolTip": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-11T03:40:44.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Sales.cs",
+              "DocumentMoniker": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\TechnicalServices\\Sales.cs",
+              "RelativeDocumentMoniker": "TechnicalServices\\Sales.cs",
+              "ToolTip": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\TechnicalServices\\Sales.cs",
+              "RelativeToolTip": "TechnicalServices\\Sales.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T04:32:04.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Items.cs",
+              "DocumentMoniker": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\TechnicalServices\\Items.cs",
+              "RelativeDocumentMoniker": "TechnicalServices\\Items.cs",
+              "ToolTip": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\TechnicalServices\\Items.cs",
+              "RelativeToolTip": "TechnicalServices\\Items.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T04:31:45.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Customers.cs",
+              "DocumentMoniker": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\TechnicalServices\\Customers.cs",
+              "RelativeDocumentMoniker": "TechnicalServices\\Customers.cs",
+              "ToolTip": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\TechnicalServices\\Customers.cs",
+              "RelativeToolTip": "TechnicalServices\\Customers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T04:30:57.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T03:38:45.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ABCPOS.cs",
+              "DocumentMoniker": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Domain\\ABCPOS.cs",
+              "RelativeDocumentMoniker": "Domain\\ABCPOS.cs",
+              "ToolTip": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Domain\\ABCPOS.cs",
+              "RelativeToolTip": "Domain\\ABCPOS.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T03:56:46.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Style.css",
+              "DocumentMoniker": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\wwwroot\\css\\Style.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\Style.css",
+              "ToolTip": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\wwwroot\\css\\Style.css",
+              "RelativeToolTip": "wwwroot\\css\\Style.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-12-11T04:48:15.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DeleteCustomer.cshtml",
+              "DocumentMoniker": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\DeleteCustomer.cshtml",
+              "RelativeDocumentMoniker": "Pages\\DeleteCustomer.cshtml",
+              "ToolTip": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\DeleteCustomer.cshtml",
+              "RelativeToolTip": "Pages\\DeleteCustomer.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-11T04:45:37.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UpdateItem.cshtml",
+              "DocumentMoniker": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\UpdateItem.cshtml",
+              "RelativeDocumentMoniker": "Pages\\UpdateItem.cshtml",
+              "ToolTip": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\UpdateItem.cshtml",
+              "RelativeToolTip": "Pages\\UpdateItem.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAHQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-11T04:45:03.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DeleteItem.cshtml",
+              "DocumentMoniker": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\DeleteItem.cshtml",
+              "RelativeDocumentMoniker": "Pages\\DeleteItem.cshtml",
+              "ToolTip": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\DeleteItem.cshtml",
+              "RelativeToolTip": "Pages\\DeleteItem.cshtml",
+              "ViewState": "AgIAAB0AAAAAAAAAAADwvzcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-11T04:45:11.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProcessSale.cshtml.cs",
+              "DocumentMoniker": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\ProcessSale.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\ProcessSale.cshtml.cs",
+              "ToolTip": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\ProcessSale.cshtml.cs",
+              "RelativeToolTip": "Pages\\ProcessSale.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T06:06:15.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DeleteItem.cshtml.cs",
+              "DocumentMoniker": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\DeleteItem.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\DeleteItem.cshtml.cs",
+              "ToolTip": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\DeleteItem.cshtml.cs",
+              "RelativeToolTip": "Pages\\DeleteItem.cshtml.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAYwEQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T05:42:19.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProcessSale.cshtml",
+              "DocumentMoniker": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\ProcessSale.cshtml",
+              "RelativeDocumentMoniker": "Pages\\ProcessSale.cshtml",
+              "ToolTip": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\ProcessSale.cshtml",
+              "RelativeToolTip": "Pages\\ProcessSale.cshtml",
+              "ViewState": "AgIAAMcAAAAAAAAAAADwv90AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-11T04:45:48.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DeleteCustomer.cshtml.cs",
+              "DocumentMoniker": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\DeleteCustomer.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\DeleteCustomer.cshtml.cs",
+              "ToolTip": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\DeleteCustomer.cshtml.cs",
+              "RelativeToolTip": "Pages\\DeleteCustomer.cshtml.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAwE0AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T05:43:25.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UpdateCustomer.cshtml.cs",
+              "DocumentMoniker": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\UpdateCustomer.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\UpdateCustomer.cshtml.cs",
+              "ToolTip": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\UpdateCustomer.cshtml.cs",
+              "RelativeToolTip": "Pages\\UpdateCustomer.cshtml.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAswHIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T05:40:11.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AddCustomer.cshtml.cs",
+              "DocumentMoniker": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\AddCustomer.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\AddCustomer.cshtml.cs",
+              "ToolTip": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\AddCustomer.cshtml.cs",
+              "RelativeToolTip": "Pages\\AddCustomer.cshtml.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAIwAMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T05:28:22.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AddItem.cshtml.cs",
+              "DocumentMoniker": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\AddItem.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\AddItem.cshtml.cs",
+              "ToolTip": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\AddItem.cshtml.cs",
+              "RelativeToolTip": "Pages\\AddItem.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T05:26:34.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AddItem.cshtml",
+              "DocumentMoniker": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\AddItem.cshtml",
+              "RelativeDocumentMoniker": "Pages\\AddItem.cshtml",
+              "ToolTip": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\AddItem.cshtml",
+              "RelativeToolTip": "Pages\\AddItem.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-11T04:44:50.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml.cs",
+              "ToolTip": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-13T17:06:49.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Domain\\Customer.cs",
+              "RelativeDocumentMoniker": "Domain\\Customer.cs",
+              "ToolTip": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Domain\\Customer.cs",
+              "RelativeToolTip": "Domain\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T04:26:48.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-11T03:41:46.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "BAIS3150_ABC_Hardware.csproj",
+              "DocumentMoniker": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\BAIS3150_ABC_Hardware.csproj",
+              "RelativeDocumentMoniker": "BAIS3150_ABC_Hardware.csproj",
+              "ToolTip": "E:\\BAIST\\Fall 2024\\BAIS3150  Softwawre Development Tools\\Week 15 Final Project\\BAIS3150_ABC_Hardware\\BAIS3150_ABC_Hardware.csproj",
+              "RelativeToolTip": "BAIS3150_ABC_Hardware.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-12-11T03:38:28.485Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

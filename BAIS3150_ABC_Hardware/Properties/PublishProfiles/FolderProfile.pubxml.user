@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+https://go.microsoft.com/fwlink/?LinkID=208121.
+-->
+<Project>
+  <PropertyGroup>
+    <_PublishTargetUrl>C:\Users\54260\OneDrive\Onedrive\BAIST\BAIS3150  Softwawre Development Tools\Week 15 Final Project\BAIS3150_ABC_Hardware\bin\Release\net8.0\publish\</_PublishTargetUrl>
+    <History>True|2024-12-17T16:39:03.4062517Z||;True|2024-12-17T09:37:23.5975408-07:00||;True|2024-12-16T23:18:16.1864716-07:00||;True|2024-12-16T23:09:42.9666659-07:00||;True|2024-12-16T22:37:52.0685069-07:00||;True|2024-12-16T22:25:34.1130342-07:00||;True|2024-12-16T22:25:00.2481904-07:00||;True|2024-12-16T22:00:40.8007216-07:00||;True|2024-12-16T21:54:29.1427085-07:00||;True|2024-12-16T21:06:20.7330233-07:00||;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+</Project>

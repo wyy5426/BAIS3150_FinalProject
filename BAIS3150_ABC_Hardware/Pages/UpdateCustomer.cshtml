@@ -1,0 +1,146 @@
+﻿@page
+@model BAIS3150_ABC_Hardware.Pages.UpdateCustomerModel
+@{
+    Layout = "_Layout";
+    ViewData["Title"] = "Update Customer";
+}
+
+@section scriptContent
+{
+    <script src="~/libraries/jquery/jquery.js"></script>
+    <script>
+        $(document).ready(function () {
+            $("form").on("submit", function (e) {
+                const submitValue = $("input[type=submit][clicked=true]").val();
+
+                if (submitValue === "Find") {
+                    const customerID = document.querySelector("input[name='CustomerID']").value;
+                    if (!customerID) {
+                        alert("Customer ID is required to find a customer!");
+                        e.preventDefault();
+                    }
+                } else if (submitValue === "Modify") {
+                    const customerIDDisplay = document.querySelector("input[name='CustomerIDDisplay']").value;
+                    const customerName = document.querySelector("input[name='CustomerName']").value;
+                    const address = document.querySelector("input[name='Address']").value;
+                    const city = document.querySelector("input[name='City']").value;
+                    const province = document.querySelector("input[name='Province']").value;
+                    const postalCode = document.querySelector("input[name='PostalCode']").value;
+
+                    if (!customerIDDisplay) {
+                        alert("Please first find a customer you want to update!");
+                        e.preventDefault();
+                    } else if (!customerName) {
+                        alert("Customer Name is required!");
+                        e.preventDefault();
+                    } else if (!address) {
+                        alert("Address is required!");
+                        e.preventDefault();
+                    } else if (!city) {
+                        alert("City is required!");
+                        e.preventDefault();
+                    } else if (!province) {
+                        alert("Province is required!");
+                        e.preventDefault();
+                    } else if (!postalCode || !/^[A-Za-z]\d[A-Za-z] \d[A-Za-z]\d$/.test(postalCode)) {
+                        alert("Postal Code must follow the pattern A1A 1A1!");
+                        e.preventDefault();
+                    }
+                }
+            });
+
+            $("input[type=submit]").click(function () {
+                $("input[type=submit]").removeAttr("clicked");
+                $(this).attr("clicked", "true");
+            });
+        });
+
+        function resetForm() {
+            document.querySelector("input[name='CustomerID']").value = '';
+            document.querySelector("input[name='CustomerIDDisplay']").value = '';
+            document.querySelector("input[name='CustomerName']").value = '';
+            document.querySelector("input[name='Address']").value = '';
+            document.querySelector("input[name='City']").value = '';
+            document.querySelector("input[name='Province']").value = '';
+            document.querySelector("input[name='PostalCode']").value = '';
+
+            const confirmationMessageElem = document.querySelector('.confirmation-message');
+            if (confirmationMessageElem) {
+                confirmationMessageElem.textContent = '';
+            }
+        }
+    </script>
+}
+
+<form method="post">
+    <table>
+        <tr>
+            <td><h1>Update Customer:</h1></td>
+        </tr>
+        <tr>
+            <td>Enter Customer ID:</td>
+            <td>
+                <input type="text" name="CustomerID" asp-for="CustomerID" />
+                <span asp-validation-for="CustomerID"></span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <input type="submit" name="Submit" value="Find" />
+                <br />
+            </td>
+        </tr>
+        <tr>
+            <td>Customer ID:</td>
+            <td>
+                <!-- Use readonly so that the value is included in form submission -->
+                <input type="text" name="CustomerIDDisplay" asp-for="CustomerIDDisplay" value="@Model.CustomerIDDisplay" readonly />
+            </td>
+        </tr>
+        <tr>
+            <td>Customer Name:</td>
+            <td>
+                <input type="text" name="CustomerName" asp-for="CustomerName" value="@Model.CustomerName" />
+            </td>
+        </tr>
+        <tr>
+            <td>Address:</td>
+            <td>
+                <input type="text" name="Address" asp-for="Address" value="@Model.Address" />
+            </td>
+        </tr>
+        <tr>
+            <td>City:</td>
+            <td>
+                <input type="text" name="City" asp-for="City" value="@Model.City" />
+            </td>
+        </tr>
+        <tr>
+            <td>Province:</td>
+            <td>
+                <input type="text" name="Province" asp-for="Province" value="@Model.Province" />
+            </td>
+        </tr>
+        <tr>
+            <td>Postal Code:</td>
+            <td>
+                <input type="text" name="PostalCode" asp-for="PostalCode" value="@Model.PostalCode" />
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <input type="submit" name="Submit" value="Modify" />
+                <input type="button" name="Submit" value="Reset" onclick="resetForm()" />
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <br />
+                @if (Model.ConfirmationMessage != null)
+                {
+                    <p class="confirmation-message">@Model.ConfirmationMessage</p>
+                }
+            </td>
+        </tr>
+    </table>
+</form>
